@@ -1,0 +1,290 @@
+[
+  {
+    "slug": "asus-esc8000a-e13p",
+    "vendor": "ASUS",
+    "model": "ESC8000A-E13P",
+    "rack_size": "4U or 5U",
+    "configurations": "C2, C4, C8, D8",
+    "nvidia_certified_ref": "https://docs.nvidia.com/certification-programs/latest/nvidia-certified-systems.html",
+    "belon_url": "https://belon.ai/en/services/hardware-supply/"
+  },
+  {
+    "slug": "compal-sgx30-2",
+    "vendor": "Compal",
+    "model": "SGX30-2",
+    "rack_size": "",
+    "configurations": "A1, A2, A4, A8, A10",
+    "nvidia_certified_ref": "https://docs.nvidia.com/certification-programs/latest/nvidia-certified-systems.html",
+    "belon_url": "https://belon.ai/en/services/hardware-supply/"
+  },
+  {
+    "slug": "compal-sx420-2a",
+    "vendor": "Compal",
+    "model": "SX420-2A",
+    "rack_size": "4U or 5U",
+    "configurations": "C2, C4, C8, D8, B1, B2, B4, B8",
+    "nvidia_certified_ref": "https://docs.nvidia.com/certification-programs/latest/nvidia-certified-systems.html",
+    "belon_url": "https://belon.ai/en/services/hardware-supply/"
+  },
+  {
+    "slug": "gigabyte-g294-z42-aap2",
+    "vendor": "GIGABYTE",
+    "model": "G294-Z42-AAP2",
+    "rack_size": "2U",
+    "configurations": "C2, C4, D2, D4",
+    "nvidia_certified_ref": "https://docs.nvidia.com/certification-programs/latest/nvidia-certified-systems.html",
+    "belon_url": "https://belon.ai/en/services/hardware-supply/"
+  },
+  {
+    "slug": "gigabyte-g494-sb0-aap2",
+    "vendor": "GIGABYTE",
+    "model": "G494-SB0-AAP2",
+    "rack_size": "4U or 5U",
+    "configurations": "B1, B2, B4, B8",
+    "nvidia_certified_ref": "https://docs.nvidia.com/certification-programs/latest/nvidia-certified-systems.html",
+    "belon_url": "https://belon.ai/en/services/hardware-supply/"
+  },
+  {
+    "slug": "gigabyte-g494-zb4-aap2",
+    "vendor": "GIGABYTE",
+    "model": "G494-ZB4-AAP2",
+    "rack_size": "4U or 5U",
+    "configurations": "C2, C4, C8, D8",
+    "nvidia_certified_ref": "https://docs.nvidia.com/certification-programs/latest/nvidia-certified-systems.html",
+    "belon_url": "https://belon.ai/en/services/hardware-supply/"
+  },
+  {
+    "slug": "gigabyte-g4l4-ad3-lax7",
+    "vendor": "GIGABYTE",
+    "model": "G4L4-AD3-LAX7",
+    "rack_size": "",
+    "configurations": "A1, A2, A4, A8, A10",
+    "nvidia_certified_ref": "https://docs.nvidia.com/certification-programs/latest/nvidia-certified-systems.html",
+    "belon_url": "https://belon.ai/en/services/hardware-supply/"
+  },
+  {
+    "slug": "gigabyte-g4l4-sd3-lax7",
+    "vendor": "GIGABYTE",
+    "model": "G4L4-SD3-LAX7",
+    "rack_size": "",
+    "configurations": "A1, A2, A4, A8, A10",
+    "nvidia_certified_ref": "https://docs.nvidia.com/certification-programs/latest/nvidia-certified-systems.html",
+    "belon_url": "https://belon.ai/en/services/hardware-supply/"
+  },
+  {
+    "slug": "gigabyte-g4l4-zd3-lax7",
+    "vendor": "GIGABYTE",
+    "model": "G4L4-ZD3-LAX7",
+    "rack_size": "",
+    "configurations": "A1, A2, A4, A8, A10",
+    "nvidia_certified_ref": "https://docs.nvidia.com/certification-programs/latest/nvidia-certified-systems.html",
+    "belon_url": "https://belon.ai/en/services/hardware-supply/"
+  },
+  {
+    "slug": "gigabyte-g894-ad3-aax7",
+    "vendor": "GIGABYTE",
+    "model": "G894-AD3-AAX7",
+    "rack_size": "",
+    "configurations": "A1, A2, A4, A8, A10",
+    "nvidia_certified_ref": "https://docs.nvidia.com/certification-programs/latest/nvidia-certified-systems.html",
+    "belon_url": "https://belon.ai/en/services/hardware-supply/"
+  },
+  {
+    "slug": "gigabyte-g894-sd3-aax7",
+    "vendor": "GIGABYTE",
+    "model": "G894-SD3-AAX7",
+    "rack_size": "",
+    "configurations": "A1, A2, A4, A8, A10",
+    "nvidia_certified_ref": "https://docs.nvidia.com/certification-programs/latest/nvidia-certified-systems.html",
+    "belon_url": "https://belon.ai/en/services/hardware-supply/"
+  },
+  {
+    "slug": "gigabyte-g894-zd3-aax7",
+    "vendor": "GIGABYTE",
+    "model": "G894-ZD3-AAX7",
+    "rack_size": "",
+    "configurations": "A1, A2, A4, A8, A10",
+    "nvidia_certified_ref": "https://docs.nvidia.com/certification-programs/latest/nvidia-certified-systems.html",
+    "belon_url": "https://belon.ai/en/services/hardware-supply/"
+  },
+  {
+    "slug": "gigabyte-xl44-sx2-aas1",
+    "vendor": "GIGABYTE",
+    "model": "XL44-SX2-AAS1",
+    "rack_size": "4U or 5U",
+    "configurations": "C8",
+    "nvidia_certified_ref": "https://docs.nvidia.com/certification-programs/latest/nvidia-certified-systems.html",
+    "belon_url": "https://belon.ai/en/services/hardware-supply/"
+  },
+  {
+    "slug": "msi-s3063g290rau4",
+    "vendor": "MSI",
+    "model": "S3063G290RAU4",
+    "rack_size": "2U",
+    "configurations": "C2, C4, D2, D4, B1, B2, B4",
+    "nvidia_certified_ref": "https://docs.nvidia.com/certification-programs/latest/nvidia-certified-systems.html",
+    "belon_url": "https://belon.ai/en/services/hardware-supply/"
+  },
+  {
+    "slug": "msi-s5063g480rae20",
+    "vendor": "MSI",
+    "model": "S5063G480RAE20",
+    "rack_size": "4U or 5U",
+    "configurations": "B1, B2, B4, B8",
+    "nvidia_certified_ref": "https://docs.nvidia.com/certification-programs/latest/nvidia-certified-systems.html",
+    "belon_url": "https://belon.ai/en/services/hardware-supply/"
+  },
+  {
+    "slug": "msi-s6053g480rau8",
+    "vendor": "MSI",
+    "model": "S6053G480RAU8",
+    "rack_size": "4U or 5U",
+    "configurations": "C2, C4, C8, D8",
+    "nvidia_certified_ref": "https://docs.nvidia.com/certification-programs/latest/nvidia-certified-systems.html",
+    "belon_url": "https://belon.ai/en/services/hardware-supply/"
+  },
+  {
+    "slug": "msi-s6053g481rau8",
+    "vendor": "MSI",
+    "model": "S6053G481RAU8",
+    "rack_size": "4U or 5U",
+    "configurations": "C8",
+    "nvidia_certified_ref": "https://docs.nvidia.com/certification-programs/latest/nvidia-certified-systems.html",
+    "belon_url": "https://belon.ai/en/services/hardware-supply/"
+  },
+  {
+    "slug": "supermicro-as-4125gs-tnrt2",
+    "vendor": "Supermicro",
+    "model": "AS-4125GS-TNRT2",
+    "rack_size": "4U or 5U",
+    "configurations": "D8",
+    "nvidia_certified_ref": "",
+    "belon_url": "https://belon.ai/en/services/hardware-supply/"
+  },
+  {
+    "slug": "supermicro-as-4126gs-nb3rt-lcc",
+    "vendor": "Supermicro",
+    "model": "AS-4126GS-NB3RT-LCC",
+    "rack_size": "",
+    "configurations": "A1, A2, A4, A8, A10",
+    "nvidia_certified_ref": "https://docs.nvidia.com/certification-programs/latest/nvidia-certified-systems.html",
+    "belon_url": "https://belon.ai/en/services/hardware-supply/"
+  },
+  {
+    "slug": "supermicro-as-5126gs-tnrt",
+    "vendor": "Supermicro",
+    "model": "AS-5126GS-TNRT",
+    "rack_size": "4U or 5U",
+    "configurations": "B1, B2, B4",
+    "nvidia_certified_ref": "https://docs.nvidia.com/certification-programs/latest/nvidia-certified-systems.html",
+    "belon_url": "https://belon.ai/en/services/hardware-supply/"
+  },
+  {
+    "slug": "supermicro-as-5126gs-tnrt-01-g2",
+    "vendor": "Supermicro",
+    "model": "AS-5126GS-TNRT-01-G2",
+    "rack_size": "4U or 5U",
+    "configurations": "C2",
+    "nvidia_certified_ref": "",
+    "belon_url": "https://belon.ai/en/services/hardware-supply/"
+  },
+  {
+    "slug": "supermicro-as-5126gs-tnrt2",
+    "vendor": "Supermicro",
+    "model": "AS-5126GS-TNRT2",
+    "rack_size": "4U or 5U",
+    "configurations": "C2, C4, C8, D8, B1, B2, B4, B8",
+    "nvidia_certified_ref": "https://docs.nvidia.com/certification-programs/latest/nvidia-certified-systems.html",
+    "belon_url": "https://belon.ai/en/services/hardware-supply/"
+  },
+  {
+    "slug": "supermicro-as-8126gs-nb3rt",
+    "vendor": "Supermicro",
+    "model": "AS-8126GS-NB3RT",
+    "rack_size": "",
+    "configurations": "A1, A2, A4, A8, A10",
+    "nvidia_certified_ref": "https://docs.nvidia.com/certification-programs/latest/nvidia-certified-systems.html",
+    "belon_url": "https://belon.ai/en/services/hardware-supply/"
+  },
+  {
+    "slug": "supermicro-sys-222c-tn",
+    "vendor": "Supermicro",
+    "model": "SYS-222C-TN",
+    "rack_size": "2U",
+    "configurations": "D2, D4",
+    "nvidia_certified_ref": "",
+    "belon_url": "https://belon.ai/en/services/hardware-supply/"
+  },
+  {
+    "slug": "supermicro-sys-222h-tn",
+    "vendor": "Supermicro",
+    "model": "SYS-222H-TN",
+    "rack_size": "2U",
+    "configurations": "D2",
+    "nvidia_certified_ref": "",
+    "belon_url": "https://belon.ai/en/services/hardware-supply/"
+  },
+  {
+    "slug": "supermicro-sys-422ga-nrt-01-g2",
+    "vendor": "Supermicro",
+    "model": "SYS-422GA-NRT-01-G2",
+    "rack_size": "4U or 5U",
+    "configurations": "C4",
+    "nvidia_certified_ref": "",
+    "belon_url": "https://belon.ai/en/services/hardware-supply/"
+  },
+  {
+    "slug": "supermicro-sys-422gl-nr",
+    "vendor": "Supermicro",
+    "model": "SYS-422GL-NR",
+    "rack_size": "4U or 5U",
+    "configurations": "C2, C4, C8, D8, B1, B2, B4, B8",
+    "nvidia_certified_ref": "https://docs.nvidia.com/certification-programs/latest/nvidia-certified-systems.html",
+    "belon_url": "https://belon.ai/en/services/hardware-supply/"
+  },
+  {
+    "slug": "supermicro-sys-422gs-nb3rt-alc",
+    "vendor": "Supermicro",
+    "model": "SYS-422GS-NB3RT-ALC",
+    "rack_size": "",
+    "configurations": "A1, A2, A4, A8, A10",
+    "nvidia_certified_ref": "https://docs.nvidia.com/certification-programs/latest/nvidia-certified-systems.html",
+    "belon_url": "https://belon.ai/en/services/hardware-supply/"
+  },
+  {
+    "slug": "supermicro-sys-422gs-nb3rt-lcc",
+    "vendor": "Supermicro",
+    "model": "SYS-422GS-NB3RT-LCC",
+    "rack_size": "",
+    "configurations": "A1, A2, A4, A8, A10",
+    "nvidia_certified_ref": "https://docs.nvidia.com/certification-programs/latest/nvidia-certified-systems.html",
+    "belon_url": "https://belon.ai/en/services/hardware-supply/"
+  },
+  {
+    "slug": "supermicro-sys-521ge-tnrt",
+    "vendor": "Supermicro",
+    "model": "SYS-521GE-TNRT",
+    "rack_size": "4U or 5U",
+    "configurations": "C2, C4, C8, D8, B1, B2, B4, B8",
+    "nvidia_certified_ref": "https://docs.nvidia.com/certification-programs/latest/nvidia-certified-systems.html",
+    "belon_url": "https://belon.ai/en/services/hardware-supply/"
+  },
+  {
+    "slug": "supermicro-sys-522ga-nrt",
+    "vendor": "Supermicro",
+    "model": "SYS-522GA-NRT",
+    "rack_size": "4U or 5U",
+    "configurations": "C2, C4, C8, D8",
+    "nvidia_certified_ref": "https://docs.nvidia.com/certification-programs/latest/nvidia-certified-systems.html",
+    "belon_url": "https://belon.ai/en/services/hardware-supply/"
+  },
+  {
+    "slug": "supermicro-sys-822gs-nb3rt",
+    "vendor": "Supermicro",
+    "model": "SYS-822GS-NB3RT",
+    "rack_size": "",
+    "configurations": "A1, A2, A4, A8, A10",
+    "nvidia_certified_ref": "https://docs.nvidia.com/certification-programs/latest/nvidia-certified-systems.html",
+    "belon_url": "https://belon.ai/en/services/hardware-supply/"
+  }
+]

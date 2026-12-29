@@ -1,0 +1,33 @@
+slug,vendor,model,rack_size,configurations,nvidia_certified_ref,belon_url
+asus-esc8000a-e13p,ASUS,ESC8000A-E13P,4U or 5U,"C2, C4, C8, D8",https://docs.nvidia.com/certification-programs/latest/nvidia-certified-systems.html,https://belon.ai/en/services/hardware-supply/
+compal-sgx30-2,Compal,SGX30-2,,"A1, A2, A4, A8, A10",https://docs.nvidia.com/certification-programs/latest/nvidia-certified-systems.html,https://belon.ai/en/services/hardware-supply/
+compal-sx420-2a,Compal,SX420-2A,4U or 5U,"C2, C4, C8, D8, B1, B2, B4, B8",https://docs.nvidia.com/certification-programs/latest/nvidia-certified-systems.html,https://belon.ai/en/services/hardware-supply/
+gigabyte-g294-z42-aap2,GIGABYTE,G294-Z42-AAP2,2U,"C2, C4, D2, D4",https://docs.nvidia.com/certification-programs/latest/nvidia-certified-systems.html,https://belon.ai/en/services/hardware-supply/
+gigabyte-g494-sb0-aap2,GIGABYTE,G494-SB0-AAP2,4U or 5U,"B1, B2, B4, B8",https://docs.nvidia.com/certification-programs/latest/nvidia-certified-systems.html,https://belon.ai/en/services/hardware-supply/
+gigabyte-g494-zb4-aap2,GIGABYTE,G494-ZB4-AAP2,4U or 5U,"C2, C4, C8, D8",https://docs.nvidia.com/certification-programs/latest/nvidia-certified-systems.html,https://belon.ai/en/services/hardware-supply/
+gigabyte-g4l4-ad3-lax7,GIGABYTE,G4L4-AD3-LAX7,,"A1, A2, A4, A8, A10",https://docs.nvidia.com/certification-programs/latest/nvidia-certified-systems.html,https://belon.ai/en/services/hardware-supply/
+gigabyte-g4l4-sd3-lax7,GIGABYTE,G4L4-SD3-LAX7,,"A1, A2, A4, A8, A10",https://docs.nvidia.com/certification-programs/latest/nvidia-certified-systems.html,https://belon.ai/en/services/hardware-supply/
+gigabyte-g4l4-zd3-lax7,GIGABYTE,G4L4-ZD3-LAX7,,"A1, A2, A4, A8, A10",https://docs.nvidia.com/certification-programs/latest/nvidia-certified-systems.html,https://belon.ai/en/services/hardware-supply/
+gigabyte-g894-ad3-aax7,GIGABYTE,G894-AD3-AAX7,,"A1, A2, A4, A8, A10",https://docs.nvidia.com/certification-programs/latest/nvidia-certified-systems.html,https://belon.ai/en/services/hardware-supply/
+gigabyte-g894-sd3-aax7,GIGABYTE,G894-SD3-AAX7,,"A1, A2, A4, A8, A10",https://docs.nvidia.com/certification-programs/latest/nvidia-certified-systems.html,https://belon.ai/en/services/hardware-supply/
+gigabyte-g894-zd3-aax7,GIGABYTE,G894-ZD3-AAX7,,"A1, A2, A4, A8, A10",https://docs.nvidia.com/certification-programs/latest/nvidia-certified-systems.html,https://belon.ai/en/services/hardware-supply/
+gigabyte-xl44-sx2-aas1,GIGABYTE,XL44-SX2-AAS1,4U or 5U,C8,https://docs.nvidia.com/certification-programs/latest/nvidia-certified-systems.html,https://belon.ai/en/services/hardware-supply/
+msi-s3063g290rau4,MSI,S3063G290RAU4,2U,"C2, C4, D2, D4, B1, B2, B4",https://docs.nvidia.com/certification-programs/latest/nvidia-certified-systems.html,https://belon.ai/en/services/hardware-supply/
+msi-s5063g480rae20,MSI,S5063G480RAE20,4U or 5U,"B1, B2, B4, B8",https://docs.nvidia.com/certification-programs/latest/nvidia-certified-systems.html,https://belon.ai/en/services/hardware-supply/
+msi-s6053g480rau8,MSI,S6053G480RAU8,4U or 5U,"C2, C4, C8, D8",https://docs.nvidia.com/certification-programs/latest/nvidia-certified-systems.html,https://belon.ai/en/services/hardware-supply/
+msi-s6053g481rau8,MSI,S6053G481RAU8,4U or 5U,C8,https://docs.nvidia.com/certification-programs/latest/nvidia-certified-systems.html,https://belon.ai/en/services/hardware-supply/
+supermicro-as-4125gs-tnrt2,Supermicro,AS-4125GS-TNRT2,4U or 5U,D8,,https://belon.ai/en/services/hardware-supply/
+supermicro-as-4126gs-nb3rt-lcc,Supermicro,AS-4126GS-NB3RT-LCC,,"A1, A2, A4, A8, A10",https://docs.nvidia.com/certification-programs/latest/nvidia-certified-systems.html,https://belon.ai/en/services/hardware-supply/
+supermicro-as-5126gs-tnrt,Supermicro,AS-5126GS-TNRT,4U or 5U,"B1, B2, B4",https://docs.nvidia.com/certification-programs/latest/nvidia-certified-systems.html,https://belon.ai/en/services/hardware-supply/
+supermicro-as-5126gs-tnrt-01-g2,Supermicro,AS-5126GS-TNRT-01-G2,4U or 5U,C2,,https://belon.ai/en/services/hardware-supply/
+supermicro-as-5126gs-tnrt2,Supermicro,AS-5126GS-TNRT2,4U or 5U,"C2, C4, C8, D8, B1, B2, B4, B8",https://docs.nvidia.com/certification-programs/latest/nvidia-certified-systems.html,https://belon.ai/en/services/hardware-supply/
+supermicro-as-8126gs-nb3rt,Supermicro,AS-8126GS-NB3RT,,"A1, A2, A4, A8, A10",https://docs.nvidia.com/certification-programs/latest/nvidia-certified-systems.html,https://belon.ai/en/services/hardware-supply/
+supermicro-sys-222c-tn,Supermicro,SYS-222C-TN,2U,"D2, D4",,https://belon.ai/en/services/hardware-supply/
+supermicro-sys-222h-tn,Supermicro,SYS-222H-TN,2U,D2,,https://belon.ai/en/services/hardware-supply/
+supermicro-sys-422ga-nrt-01-g2,Supermicro,SYS-422GA-NRT-01-G2,4U or 5U,C4,,https://belon.ai/en/services/hardware-supply/
+supermicro-sys-422gl-nr,Supermicro,SYS-422GL-NR,4U or 5U,"C2, C4, C8, D8, B1, B2, B4, B8",https://docs.nvidia.com/certification-programs/latest/nvidia-certified-systems.html,https://belon.ai/en/services/hardware-supply/
+supermicro-sys-422gs-nb3rt-alc,Supermicro,SYS-422GS-NB3RT-ALC,,"A1, A2, A4, A8, A10",https://docs.nvidia.com/certification-programs/latest/nvidia-certified-systems.html,https://belon.ai/en/services/hardware-supply/
+supermicro-sys-422gs-nb3rt-lcc,Supermicro,SYS-422GS-NB3RT-LCC,,"A1, A2, A4, A8, A10",https://docs.nvidia.com/certification-programs/latest/nvidia-certified-systems.html,https://belon.ai/en/services/hardware-supply/
+supermicro-sys-521ge-tnrt,Supermicro,SYS-521GE-TNRT,4U or 5U,"C2, C4, C8, D8, B1, B2, B4, B8",https://docs.nvidia.com/certification-programs/latest/nvidia-certified-systems.html,https://belon.ai/en/services/hardware-supply/
+supermicro-sys-522ga-nrt,Supermicro,SYS-522GA-NRT,4U or 5U,"C2, C4, C8, D8",https://docs.nvidia.com/certification-programs/latest/nvidia-certified-systems.html,https://belon.ai/en/services/hardware-supply/
+supermicro-sys-822gs-nb3rt,Supermicro,SYS-822GS-NB3RT,,"A1, A2, A4, A8, A10",https://docs.nvidia.com/certification-programs/latest/nvidia-certified-systems.html,https://belon.ai/en/services/hardware-supply/
